@@ -8,7 +8,7 @@ The main goal is to simulate a "Conformance Check" scenario, validating if an ex
 This project was created as part of my preparation for the **Junior Engineer** role, focusing on backend validation and code quality.
 
 ## 🛠 Tech Stack
-* **Java 17**
+* **Java 24**
 * **RestAssured** (Fluent API Testing)
 * **JUnit 5** (Test Runner)
 * **Maven** (Dependency Management)
@@ -30,5 +30,6 @@ Prerequisites: Java 17+ and Maven installed.
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/castelani325/raidiam-conformance-practice.git](https://github.com/castelani325/raidiam-conformance-practice.git)
+
 
 Created by Otávio Castelani
